@@ -1,6 +1,6 @@
 # Odoo AI & MCP SafeGuard — Human-in-the-Loop Firewall (`odoo20_mcp_safeguard`)
 
-[![AgentTrustLabs Verified](https://agenttrustlabs.com/api/v1/badge/safeguard-bigde-live-mcp.svg)](https://agenttrustlabs.com/verify/safeguard-bigde-live-mcp)
+[![AgentTrustLabs Verified](https://agenttrustlabs.com/badge/safeguard-bigde-live-mcp.svg)](https://agenttrustlabs.com/verify/safeguard-bigde-live-mcp)
 [![Live Sandbox](https://img.shields.io/badge/Live_Demo-safeguard.bigde.live-0f172a)](https://safeguard.bigde.live)
 [![Odoo Compatibility](https://img.shields.io/badge/Odoo-18.0_%7C_19.0_%7C_20.0-714B67)](https://safeguard.bigde.live)
 
