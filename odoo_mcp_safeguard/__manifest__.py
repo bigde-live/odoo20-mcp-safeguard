@@ -1,0 +1,25 @@
+{
+    "name": "Odoo MCP Approval Firewall & AI Agent Audit Log",
+    "version": "19.0.1.1.0",
+    "category": "Technical/Security",
+    "summary": "Human-in-the-Loop approval firewall, XML-RPC/JSON-RPC MCP bridge interceptor, and SHA-256 audit log for Odoo 19.0.",
+    "description": "Intercepts mutating XML-RPC and JSON-RPC calls from external MCP bridges connected to Odoo 19.0 (invoice validation, outbound payments, price changes, record deletion, and high-value purchase orders), enforcing 1-click HMAC-SHA256 human approvals via Slack, Microsoft Teams, Telegram, Email, and MCP Apps with an immutable SHA-256 hash-chained audit log. Managed proxy & plans at https://safeguard.bigde.live/. Independent software; not affiliated with Odoo S.A.",
+    "author": "Yoggurin (BIGDE)",
+    "website": "https://safeguard.bigde.live/",
+    "live_test_url": "https://safeguard.bigde.live/",
+    "support": "info@bigde.live",
+    "license": "LGPL-3",
+    "depends": ["base", "account", "purchase", "product", "mail"],
+    "data": [
+        "security/ir.model.access.csv",
+        "views/safeguard_views.xml",
+        "views/res_config_settings_views.xml",
+    ],
+    "images": [
+        "static/description/banner.png",
+        "static/description/screenshot_1.png",
+        "static/description/screenshot_2.png",
+    ],
+    "installable": True,
+    "application": True,
+}
