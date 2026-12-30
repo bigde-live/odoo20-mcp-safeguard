@@ -1,4 +1,4 @@
-DEFAULT_SAFEGUARD_PROXY_URL = "https://odoo20-mcp-safeguard.us-duty-shield-cape-sec232-mcp.workers.dev"
+DEFAULT_SAFEGUARD_PROXY_URL = "https://safeguard.bigde.live"
 
 try:
     from odoo import fields, models

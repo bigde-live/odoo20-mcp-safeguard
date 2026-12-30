@@ -88,7 +88,7 @@ class TestOdooSafeguardCrypto(unittest.TestCase):
     def test_default_proxy_url_points_to_deployed_worker(self):
         self.assertEqual(
             res_config_settings.DEFAULT_SAFEGUARD_PROXY_URL,
-            "https://odoo20-mcp-safeguard.us-duty-shield-cape-sec232-mcp.workers.dev",
+            "https://safeguard.bigde.live",
         )
         self.assertNotIn(".zip", res_config_settings.DEFAULT_SAFEGUARD_PROXY_URL)
 
