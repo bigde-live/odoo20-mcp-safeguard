@@ -4,7 +4,7 @@
     "category": "Technical/Security",
     "summary": "Human-in-the-Loop approval firewall, immutable SHA-256 audit log, and HMAC webhook executor for Odoo 20 native /mcp endpoint.",
     "description": "Protects Odoo 20's native /mcp endpoint (and XML-RPC/JSON-RPC MCP bridges) from unapproved AI agent writes (invoice validation, outbound payments, price changes, record deletion, and high-value purchase orders). Managed edge proxy & approval plans available at https://safeguard.bigde.live/ ($49/$99/$149/mo billed via Paddle.com as Merchant of Record, 14-day refund policy). Independent software; not affiliated with Odoo S.A.",
-    "author": "Yoggurin (BIGDE)",
+    "author": "BIGDE",
     "website": "https://safeguard.bigde.live/",
     "live_test_url": "https://safeguard.bigde.live/",
     "support": "info@bigde.live",
